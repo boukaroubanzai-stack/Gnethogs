@@ -1,0 +1,1 @@
+this project aims at making a gnome ui for nethogs
