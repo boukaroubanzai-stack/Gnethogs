@@ -256,7 +256,7 @@ class NethogsRunner:
             self._on_error("sudo is not available on this system.")
             return
 
-        cmd = [sudo_path, "-S", nethogs_path, "-t", "-d", "1"]
+        cmd = [sudo_path, "-S", nethogs_path, "-t", "-C", "-d", "1"]
         if self._device:
             cmd.append(self._device)
 
